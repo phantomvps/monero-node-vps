@@ -71,3 +71,8 @@ See [VPS for a Monero node](https://phantomvps.com/monero-node-vps?ref=github).
 MIT
 
 Related: [server-install-scripts](https://github.com/phantomvps/server-install-scripts) has more tested setup scripts and ready apps for Ubuntu and Debian; guides at [phantomvps.com/blog](https://phantomvps.com/blog?ref=github).
+
+## Docs and mirrors
+
+- Docs: [Monero node ready app docs](https://phantomvps.com/docs/app-monero-node?ref=github)
+- Primary repository: [GitHub](https://github.com/phantomvps/monero-node-vps). Read-only mirror: [GitLab](https://gitlab.com/phantomvps/monero-node-vps), synced daily. Please open issues and pull requests on GitHub.
